@@ -8,4 +8,10 @@ Disallow: /images/
 User-agent: Googlebot-Image
 Allow: /
 
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
 Sitemap: https://neilrooney.com/sitemap.xml
